@@ -1,17 +1,15 @@
 {
-  "versao": "1.0.0",
+  "versao": "1.1.0",
   "data": "2026-12-24",
   "novidades": [
-    "Lançamento do Sevilio Laser 1.0.0",
-    "Editor visual no molde do copo com mouse",
-    "Texto e figuras com mouse (mover, escala e girar)",
-    "Rotativo de rolos e de mandril (chuck) com calibração pelo quadrado 20x20 e compensação do cone",
-    "Salvar e abrir projeto completo (.sevilio)",
-    "Versão Demo gratuita para testar, com ativação por serial",
-    "LightBurn e LaserGRBL com parâmetros prontos",
-    "Atualização pelo botão Verificar atualização"
+    "Foto no copo: material/cor do copo com inversão automática (preto, claro, vidro, inox, madeira)",
+    "Máscaras de foto (círculo, oval, coração e mais) com degradê interno/externo/ambos e ajuste com o mouse",
+    "Sem pontilhado (preto e branco chapado) com ajuste fino de sombras e luzes",
+    "Borracha da foto com tamanho ajustável e desfazer",
+    "Remoção de fundo focada em pessoa/rosto com ajustes",
+    "Novo WhatsApp de contato: 11 96175-3737"
   ],
-  "url_zip": "https://github.com/Sevilio/sevilio-laser/releases/download/v1.0.0/sevilio-laser-lightburn.zip",
-  "sha256": "d94bf3152209a7db9fc96cdcba2f805d9521f647ba31214e39fa788f346a91b0",
+  "url_zip": "https://github.com/Sevilio/sevilio-laser/releases/download/v1.1.0/sevilio-laser-lightburn.zip",
+  "sha256": "ef58c0fe33bf5e365767231c2eb01668b9ee2c8bfd21a3fe989c8c40a2ee109b",
   "obrigatoria": false
 }
