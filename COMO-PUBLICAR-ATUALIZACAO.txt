@@ -1,0 +1,188 @@
+================================================================
+SEVILIO LASER — COMO PUBLICAR ATUALIZAÇÃO PELO GITHUB (GRÁTIS)
+Conta do Wagner: Sevilio • Repositório: sevilio-laser
+================================================================
+O programa (Demo e completa) tem o botão "Verificar atualização"
+e também verifica sozinho 1 vez por dia ao abrir. Ele procura a
+versão nova nestes endereços fixos do GitHub Releases:
+
+  Completa: https://github.com/Sevilio/sevilio-laser/releases/latest/download/atualizacao-completa.json
+  Demo:     https://github.com/Sevilio/sevilio-laser/releases/latest/download/atualizacao-demo.json
+
+Esses endereços JÁ ESTÃO dentro dos pacotes finais v1.0.0
+(sevilio-laser-lightburn.zip e sevilio-laser-DEMO.zip). A primeira
+cópia distribuída já nasce sabendo onde procurar as próximas.
+
+"latest/download" sempre aponta para a Release MAIS RECENTE que
+você publicar. Por isso TODA Release precisa ter os 4 arquivos
+anexados: ZIP da completa + ZIP da Demo + os 2 manifestos
+(atualizacao-completa.json e atualizacao-demo.json), mesmo que
+só uma das versões tenha mudado.
+
+Você publica logado na SUA conta, no seu navegador. Nunca passe
+sua senha do GitHub para ninguém — nem para o Muse. Para gerar
+pacotes e manifestos, ninguém precisa da sua senha.
+
+----------------------------------------------------------------
+PASSO 1 — REPOSITÓRIO (conferir uma vez só)
+----------------------------------------------------------------
+1. Entre em github.com logado na conta Sevilio.
+2. Se ainda não existir o repositório, clique no "+" no canto
+   superior direito -> "New repository".
+3. Repository name: sevilio-laser
+   Deixe PUBLIC (público) — é o que permite o programa baixar a
+   atualização sem senha. Não precisa marcar mais nada.
+4. Clique em "Create repository". Você NÃO precisa subir
+   código-fonte nenhum: o repositório serve só para as Releases
+   com os arquivos anexados.
+
+ATENÇÃO — repositório público significa que qualquer pessoa pode
+baixar os ZIPs da Release. Isso é seguro do nosso jeito:
+- A versão COMPLETA continua exigindo o serial gerado por você
+  para o computador da pessoa. Baixar não libera nada.
+- A DEMO é gratuita mesmo, feita para testar.
+- NUNCA anexe o GERADOR DE LICENÇAS numa Release, nem suba ele
+  para o repositório. Quem tem o gerador cria serial para
+  qualquer computador. Ele fica só no seu PC, com cópia reserva.
+
+----------------------------------------------------------------
+PASSO 2 — PUBLICAR A RELEASE v1.0.0 (a primeira, já está tudo pronto)
+----------------------------------------------------------------
+Os 4 arquivos finais da v1.0.0 já foram gerados para você, com
+o SHA-256 dos manifestos conferindo com os ZIPs:
+
+  1. sevilio-laser-lightburn.zip   (versão completa v1.0.0)
+  2. sevilio-laser-DEMO.zip        (versão Demo v1.0.0)
+  3. atualizacao-completa.json     (manifesto da completa)
+  4. atualizacao-demo.json         (manifesto da Demo)
+
+Baixe esses 4 arquivos e guarde numa pasta do seu PC. Depois:
+
+1. Entre no repositório https://github.com/Sevilio/sevilio-laser
+2. Clique em "Releases" (lado direito) -> "Create a new release"
+   (nas próximas vezes aparece "Draft a new release").
+3. Em "Choose a tag", digite exatamente: v1.0.0
+   e clique em "Create new tag: v1.0.0".
+4. Release title (título), cole exatamente:
+   Sevilio Laser 1.0.0 — lançamento (completa + Demo grátis)
+5. Na descrição, cole o texto pronto abaixo (entre as linhas):
+
+-----8<----- COPIAR DAQUI -----8<-----
+## Sevilio Laser 1.0.0 — lançamento
+
+Programa para preparar artes e gravar copos e peças cilíndricas
+na sua laser, com tudo calculado antes de mandar para o
+LightBurn ou para o LaserGRBL (gratuito).
+
+### Novidades desta versão
+- Editor visual no molde do copo com mouse
+- Texto e figuras com mouse (mover, escala e girar)
+- Rotativo de rolos e de mandril (chuck), com calibração pelo
+  quadrado 20x20 e compensação do cone
+- Salvar e abrir projeto completo (.sevilio)
+- Versão Demo gratuita para testar, com ativação por serial
+- LightBurn e LaserGRBL com parâmetros prontos
+- Atualização pelo botão "Verificar atualização"
+
+### Qual arquivo baixar?
+- **sevilio-laser-DEMO.zip** — versão Demo gratuita: testa toda
+  a edição sem comprar. Salvar projetos, exportar e gravar são
+  da versão completa.
+- **sevilio-laser-lightburn.zip** — versão completa: precisa do
+  serial de ativação para o seu computador.
+
+Os arquivos atualizacao-completa.json e atualizacao-demo.json
+são os manifestos que o programa usa para verificar atualização
+sozinho. Não precisa abrir nem editar.
+
+### Quer a versão completa?
+Chame no WhatsApp 11 99862-7935 ou pelo e-mail
+sevilio@hotmail.com. Na Demo, o botão "Ativar versão completa"
+já manda a mensagem pronta com o ID do seu computador.
+-----8<----- ATÉ AQUI -----8<-----
+
+6. Arraste para a área de anexos ("Attach binaries by dropping
+   them here or selecting them") os 4 arquivos da lista acima.
+   Confira os nomes: precisam estar exatamente como na lista,
+   senão o endereço fixo de atualização não encontra.
+7. NÃO marque "Set as a pre-release". Deixe como release normal
+   (é ela que vira a "latest" que o programa procura).
+8. Clique em "Publish release". Pronto, canal no ar!
+
+----------------------------------------------------------------
+PASSO 3 — TESTAR O BOTÃO DEPOIS DE PUBLICAR
+----------------------------------------------------------------
+1. Abra o Sevilio Laser (Demo ou completa) v1.0.0 no seu PC.
+2. Clique em "🔄 Verificar atualização" no topo.
+3. Como a Release publicada também é a 1.0.0, o certo é ele
+   dizer que você já está na versão mais nova. Isso já prova
+   que o canal funciona: ele achou o manifesto no GitHub,
+   comparou as versões e viu que são iguais.
+4. Quando sair a 1.0.1 e você publicar a Release nova, o mesmo
+   botão mostra a janela "Tem versão nova" com as novidades.
+   "Baixar e instalar agora" baixa do GitHub, confere o
+   SHA-256, pede sua confirmação, fecha, atualiza por cima e
+   reabre já na versão nova.
+5. Ativação/serial, configurações, calibrações e projetos
+   .sevilio são preservados. Demo continua Demo (serial já
+   inserido continua valendo); completa continua ativada.
+
+Quem já tem o programa recebe o aviso sozinho ao abrir (no
+máximo 1 vez por dia, sem travar a abertura; sem internet, ele
+fica quieto). A pessoa sempre escolhe "Baixar e instalar agora"
+ou "Depois" — nada baixa nem instala escondido.
+
+Se o botão disser que não conseguiu verificar: confira se a
+Release foi publicada (não ficou em rascunho/Draft), se o
+repositório está público e se os manifestos estão anexados com
+os nomes exatos atualizacao-completa.json e
+atualizacao-demo.json.
+
+----------------------------------------------------------------
+PASSO 4 — VERSÕES SEGUINTES (1.0.1, 1.1.0...)
+----------------------------------------------------------------
+Cada vez que sair versão nova:
+1. Peça os ZIPs novos já com o número da versão nova dentro do
+   programa (Demo + completa), junto com os manifestos gerados
+   a partir DELES (o SHA-256 muda a cada ZIP novo, por isso o
+   manifesto sempre é gerado depois dos ZIPs finais).
+   Se for gerar você mesmo, coloque os dois ZIPs e o arquivo
+   gerar-manifest-atualizacao.py numa mesma pasta e rode:
+
+   python gerar-manifest-atualizacao.py --versao 1.0.1 --usuario Sevilio --zip-completa sevilio-laser-lightburn.zip --zip-demo sevilio-laser-DEMO.zip --novidades "O que mudou item 1; O que mudou item 2"
+
+   (Se "python" não funcionar, tente "py". Para correção grave,
+   acrescente --obrigatoria; use raramente.)
+2. Crie uma Release nova: tag v1.0.1 (v + versão), título
+   "Sevilio Laser 1.0.1", descrição com as novidades.
+3. Anexe os 4 arquivos (2 ZIPs novos + 2 manifestos novos) e
+   clique em "Publish release".
+4. Teste o botão "Verificar atualização" no seu PC: tem que
+   oferecer a versão nova.
+
+----------------------------------------------------------------
+CUIDADOS E DÚVIDAS
+----------------------------------------------------------------
+- Versão nova = número maior: 1.0.0 -> 1.0.1 -> 1.1.0 -> 2.0.0.
+  O programa compara os números; se publicar número igual ou
+  menor, ninguém recebe aviso.
+- Errou algo na Release? Não apague a antiga por impulso: crie
+  uma Release nova com número MAIOR (ex.: 1.0.2) com os arquivos
+  certos. O "latest" passa a apontar para ela.
+- Mudou só a Demo ou só a completa? Mesmo assim anexe os 4
+  arquivos na Release nova (reaproveite o ZIP da que não mudou,
+  gerando os manifestos com a versão nova).
+- O ZIP da Demo só atualiza quem está na Demo, e o da completa
+  só quem está na completa. O programa confere isso antes de
+  instalar e recusa pacote do tipo errado.
+- Nunca anexe: gerador de licenças, senha, arquivos com serial
+  de cliente. Só os 4 arquivos.
+- Repositório público: qualquer um baixa os ZIPs, mas a completa
+  sem serial não salva nem grava — continua protegida pela
+  licença por computador.
+
+Resumo: baixar os 4 arquivos da v1.0.0 -> repositório público
+Sevilio/sevilio-laser -> Release com tag v1.0.0, título e
+descrição prontos acima -> anexar os 4 -> Publish release ->
+testar o botão "Verificar atualização" (tem que dizer que já
+está na versão mais nova).

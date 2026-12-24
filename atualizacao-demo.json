@@ -1,0 +1,17 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-24",
+  "novidades": [
+    "Lançamento do Sevilio Laser 1.0.0",
+    "Editor visual no molde do copo com mouse",
+    "Texto e figuras com mouse (mover, escala e girar)",
+    "Rotativo de rolos e de mandril (chuck) com calibração pelo quadrado 20x20 e compensação do cone",
+    "Salvar e abrir projeto completo (.sevilio)",
+    "Versão Demo gratuita para testar, com ativação por serial",
+    "LightBurn e LaserGRBL com parâmetros prontos",
+    "Atualização pelo botão Verificar atualização"
+  ],
+  "url_zip": "https://github.com/Sevilio/sevilio-laser/releases/download/v1.0.0/sevilio-laser-DEMO.zip",
+  "sha256": "9670c6079c06165825f5223accf5fb63ad6aeea01cb48bf10ef4466a2d29c409",
+  "obrigatoria": false
+}
