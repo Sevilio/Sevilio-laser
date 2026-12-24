@@ -1,0 +1,13 @@
+Olá! Obrigado pelo interesse no Sevilio Laser 😊
+
+Ele é um programa para Windows que prepara sua foto/arte para gravar em copo a laser e envia pronto para o LightBurn ou para o LaserGRBL gratuito.
+
+Ele já ajuda com:
+✅ Copo preto, claro ou vidro, com inversão automática
+✅ Máscaras com degradê (coração, círculo, oval e mais)
+✅ Remoção de fundo e borracha para limpar a foto
+✅ Texto e figuras ajustáveis com o mouse
+✅ Rotativo de rolos ou mandril
+✅ Salvar o projeto e continuar depois
+
+Você quer que eu te envie a DEMO GRÁTIS para testar primeiro?
